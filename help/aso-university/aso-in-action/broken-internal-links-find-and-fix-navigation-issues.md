@@ -1,17 +1,17 @@
 ---
-title: 了解并解决断开的反向链接问题
-description: 了解损坏的后链接是什么、它们为什么重要以及如何查看ASO建议的操作。
+title: 断开的内部链接：查找并修复导航问题
+description: 说明断开的内部链接如何影响导航，并演示如何在Adobe Sites Optimizer中查看和解决这些影响。
 role: Admin, Leader, User
 level: Beginner, Intermediate
 doc-type: Feature Video
 last-substantial-update: 2026-11-16
 hide: true
-source-git-commit: d09dcf576bd85cafc4352fb5b653363e0de52279
+source-git-commit: 4a075e4fe7ac11ad2830db9f90efc8754c20e415
 workflow-type: tm+mt
-source-wordcount: '120'
+source-wordcount: '135'
 ht-degree: 2%
 ---
-# 了解并解决断开的反向链接问题
+# 断开的内部链接：查找并修复导航问题
 
 [!BADGE 即将推出]{type=Informative tooltip="这个课程马上就要上来了。 检查更新。"}
 
@@ -24,8 +24,8 @@ ht-degree: 2%
 
 ## 你将学到的内容
 
-* 了解损坏的后链接是什么、它们为什么重要以及如何查看ASO建议的操作。
+* 说明断开的内部链接如何影响导航，并演示如何在Adobe Sites Optimizer中查看和解决这些影响。
 
-![即将推出视频：了解并解决损坏的后链接](../assets/coming-soon.png)
+![视频即将推出：断开的内部链接：查找并修复导航问题](../assets/coming-soon.png)
 
 有关详细说明和要求，请参阅[Sites Optimizer文档](../../documentation/overview.md)。

@@ -1,17 +1,17 @@
 ---
-title: 优化H1标题和Meta标签
-description: 了解H1标题和元标记的作用，然后查看ASO的建议。
+title: Source上的自动修复：查看并应用优化
+description: 解释在源位置进行修复意味着什么，并演示对支持的机会的审查和申请过程。
 role: Admin, Leader, User
 level: Beginner, Intermediate
 doc-type: Feature Video
 last-substantial-update: 2026-11-16
 hide: true
-source-git-commit: d09dcf576bd85cafc4352fb5b653363e0de52279
+source-git-commit: 4a075e4fe7ac11ad2830db9f90efc8754c20e415
 workflow-type: tm+mt
-source-wordcount: '117'
+source-wordcount: '131'
 ht-degree: 2%
 ---
-# 优化H1标题和Meta标签
+# Source上的自动修复：查看并应用优化
 
 [!BADGE 即将推出]{type=Informative tooltip="这个课程马上就要上来了。 检查更新。"}
 
@@ -24,8 +24,8 @@ ht-degree: 2%
 
 ## 你将学到的内容
 
-* 了解H1标题和元标记的作用，然后查看ASO的建议。
+* 解释在源位置进行修复意味着什么，并演示对支持的机会的审查和申请过程。
 
-![视频即将推出：优化H1标题和Meta标记](../assets/coming-soon.png)
+![视频即将推出：Source上的自动修复：查看并应用您的优化](../assets/coming-soon.png)
 
 有关详细说明和要求，请参阅[Sites Optimizer文档](../../documentation/overview.md)。

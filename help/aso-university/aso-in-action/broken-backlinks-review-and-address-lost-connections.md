@@ -1,17 +1,17 @@
 ---
-title: 改进图像替换文本
-description: 了解替换文本的用途以及如何查看建议以获取更多有用的图像描述。
+title: 断开的反向链接：查看并解决丢失的连接
+description: 解释断开的反链接、它们很重要的原因，以及如何查看Adobe Sites Optimizer推荐的操作。
 role: Admin, Leader, User
 level: Beginner, Intermediate
 doc-type: Feature Video
 last-substantial-update: 2026-11-16
 hide: true
-source-git-commit: d09dcf576bd85cafc4352fb5b653363e0de52279
+source-git-commit: 4a075e4fe7ac11ad2830db9f90efc8754c20e415
 workflow-type: tm+mt
-source-wordcount: '117'
+source-wordcount: '126'
 ht-degree: 2%
 ---
-# 改进图像替换文本
+# 断开的反向链接：查看并解决丢失的连接
 
 [!BADGE 即将推出]{type=Informative tooltip="这个课程马上就要上来了。 检查更新。"}
 
@@ -24,8 +24,8 @@ ht-degree: 2%
 
 ## 你将学到的内容
 
-* 了解替换文本的用途以及如何查看建议以获取更多有用的图像描述。
+* 解释断开的反链接、它们很重要的原因，以及如何查看Adobe Sites Optimizer推荐的操作。
 
-![视频即将推出：改进图像替换文本](../assets/coming-soon.png)
+![视频即将推出：断开的反向链接：审阅并解决连接丢失问题](../assets/coming-soon.png)
 
 有关详细说明和要求，请参阅[Sites Optimizer文档](../../documentation/overview.md)。

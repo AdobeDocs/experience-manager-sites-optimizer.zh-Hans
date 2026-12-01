@@ -1,17 +1,17 @@
 ---
-title: 什么是个人人工智能代理？
-description: 了解什么是个人AI代理，它们与聊天机器人有何不同，以及它们如何帮助人们完成任务。
+title: 什么是个人AI代理？
+description: 解释什么是个人人工智能代理，它们与聊天机器人有何不同，以及它们如何帮助人们完成任务。
 role: Admin, Leader, User
 level: Beginner
 doc-type: Feature Video
 last-substantial-update: 2026-11-16
 hide: true
-source-git-commit: d09dcf576bd85cafc4352fb5b653363e0de52279
+source-git-commit: 4a075e4fe7ac11ad2830db9f90efc8754c20e415
 workflow-type: tm+mt
 source-wordcount: '117'
 ht-degree: 2%
 ---
-# 什么是个人人工智能代理？
+# 什么是个人AI代理？
 
 [!BADGE 即将推出]{type=Informative tooltip="这个课程马上就要上来了。 检查更新。"}
 
@@ -24,7 +24,7 @@ ht-degree: 2%
 
 ## 你将学到的内容
 
-* 了解什么是个人AI代理，它们与聊天机器人有何不同，以及它们如何帮助人们完成任务。
+* 解释什么是个人人工智能代理，它们与聊天机器人有何不同，以及它们如何帮助人们完成任务。
 
 ![视频即将推出：什么是个人AI代理？](../assets/coming-soon.png)
 
