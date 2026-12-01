@@ -1,9 +1,9 @@
 ---
 title: Sites Optimizer大学
 description: 与Sites Optimizer University一起了解网站优化和SEO Essentials以及如何利用Adobe Experience Manager Sites Optimizer机会采取行动。
-source-git-commit: 4a075e4fe7ac11ad2830db9f90efc8754c20e415
+source-git-commit: 8423651f28742ea9a9e0d70901e7c47d50a1acc2
 workflow-type: tm+mt
-source-wordcount: '391'
+source-wordcount: '379'
 ht-degree: 3%
 ---
 
@@ -25,7 +25,7 @@ ht-degree: 3%
 
 什么是个人AI代理？
 
-**即将推出。** 解释什么是个人人工智能代理，它们与聊天机器人有何不同，以及它们如何帮助人们完成任务。
+解释什么是个人人工智能代理，它们与聊天机器人有何不同，以及它们如何帮助人们完成任务。
 
 [即将推出](news-and-insights/what-is-a-personal-ai-agent.md)
 :::
@@ -41,7 +41,7 @@ ht-degree: 3%
 
 Source上的自动修复：查看并应用优化
 
-**即将推出。** 解释在源位置进行修复意味着什么，并演示对支持的机会的审查和申请过程。
+解释在源位置进行修复意味着什么，并演示对支持的机会的审查和申请过程。
 
 [即将推出](aso-in-action/autofix-at-source-review-and-apply-your-optimizations.md)
 :::
@@ -50,7 +50,7 @@ Source上的自动修复：查看并应用优化
 
 断开的内部链接：查找并修复导航问题
 
-**即将推出。** 说明断开的内部链接如何影响导航，并演示如何在Adobe Sites Optimizer中查看和解决这些影响。
+说明断开的内部链接如何影响导航，并演示如何在Adobe Sites Optimizer中查看和解决这些影响。
 
 [即将推出](aso-in-action/broken-internal-links-find-and-fix-navigation-issues.md)
 :::
@@ -59,7 +59,7 @@ Source上的自动修复：查看并应用优化
 
 断开的反向链接：查看并解决丢失的连接
 
-**即将推出。** 解释断开的反链接、它们很重要的原因，以及如何查看Adobe Sites Optimizer推荐的操作。
+解释断开的反链接、它们很重要的原因，以及如何查看Adobe Sites Optimizer推荐的操作。
 
 [即将推出](aso-in-action/broken-backlinks-review-and-address-lost-connections.md)
 :::
@@ -68,7 +68,7 @@ Source上的自动修复：查看并应用优化
 
 图像替换文本：查看并改进描述
 
-**即将推出。** 解释替换文字的用途并演示如何审查建议以获取更有用的图像描述。
+解释替换文字的用途并演示如何审查建议以获取更有用的图像描述。
 
 [即将推出](aso-in-action/image-alt-text-review-and-improve-your-descriptions.md)
 :::
@@ -86,7 +86,7 @@ H1和Meta标记：查看和优化页面信号
 
 内容新鲜度：查看和刷新内容
 
-**即将推出。** 解释哪些因素会使内容过时，以及Adobe Sites Optimizer如何帮助客户识别可能需要关注的页面。
+解释哪些因素会使内容过时，以及Adobe Sites Optimizer如何帮助客户识别可能需要关注的页面。
 
 [即将推出](aso-in-action/content-freshness-review-and-refresh-your-content.md)
 :::
