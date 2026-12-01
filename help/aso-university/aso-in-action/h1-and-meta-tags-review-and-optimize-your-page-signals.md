@@ -124,7 +124,7 @@ H1将页面介绍给访客，标题标记在浏览器中标识该页面并影响
 
 ### 相关文档
 
-- [Adobe Sites Optimizer入门](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/basics)
-- [元数据无效或缺失机会](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata)
+- [Adobe Sites Optimizer入门](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-sites-optimizer/content/documentation/basics)
+- [元数据无效或缺失机会](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata)
 - [Google如何生成标题链接](https://developers.google.com/search/docs/appearance/title-link)
 - [Google如何生成搜索片段](https://developers.google.com/search/docs/appearance/snippet)
