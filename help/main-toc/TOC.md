@@ -2,10 +2,10 @@
 user-guide-title: Experience Manager Sites Optimizer
 breadcrumb-title: AEM Sites Optimizer
 user-guide-description: 这是用户指南的描述，将显示在登陆页面上。
-source-git-commit: bde4b829ceb9c97cb6510c2efc0fa2d322135d21
+source-git-commit: a5675957ff4ff7d7097d4c301c991a529fb43010
 workflow-type: tm+mt
-source-wordcount: '145'
-ht-degree: 91%
+source-wordcount: '150'
+ht-degree: 92%
 ---
 
 # Experience Manager Sites Optimizer {#content}
@@ -55,8 +55,11 @@ ht-degree: 91%
     + 审核{#preflight-audits}
       + [概述](/help/documentation/preflight/audits.md)
       + [审核结果](/help/documentation/preflight/audit-results.md)
+      + [审核设置](/help/documentation/preflight/audit-settings.md)
       + 审核类别{#preflight-opportunities}
-        + [辅助功能](/help/documentation/preflight/opportunities/accessibility.md)
+        + 辅助功能{#preflight-accessibility}
+          + [概述](/help/documentation/preflight/opportunities/accessibility.md)
+          + [替代文本](/help/documentation/preflight/opportunities/accessibility/alt-text.md)
         + SEO{#preflight-seo}
           + [概述](/help/documentation/preflight/opportunities/seo.md)
           + [元标记](/help/documentation/preflight/opportunities/seo/metatags.md)
