@@ -84,6 +84,6 @@ Preflight会在页面的时限内生成建议。 当建议不可用时，**建�
    * 对于作为链接唯一内容的图像，请描述链接的位置。
 1. 运行&#x200B;**重新分析**&#x200B;以在进行更改后再次检查页面。
 
-在AEM Sites页面编辑器和Adobe Managed Services中，突出显示需要&#x200B;**编辑模式**。 在通用编辑器中，图像必须是可编辑内容的一部分；如果图像本身不能直接编辑，则预检会突出显示最接近的可编辑块。 有关详细信息，请参阅页面](../../audit-results.md#highlight-on-page)上的[突出显示。
+在AEM Sites页面编辑器和Adobe Managed Services中，突出显示需要&#x200B;**编辑模式**。 在通用编辑器中，图像必须是可编辑内容的一部分；如果图像本身不能直接编辑，则预检会突出显示最接近的可编辑块。 有关详细信息，请参阅页面[&#128279;](../../audit-results.md#highlight-on-page)上的突出显示。
 
 要了解如何查看和解决机会，请参阅[Preflight中的审核结果](../../audit-results.md)。 有关Sites Optimizer及其优化工作流中的网站范围的机会，请参阅[缺少替换文本机会](/help/documentation/opportunities/missing-alt-text.md)。
