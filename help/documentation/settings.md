@@ -8,10 +8,10 @@ product_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: c372679073253df686a77daccb6cb548622181f5
+source-git-commit: baa8fd421a1e8c13fe6a3ee1f3c825cc330d8aae
 workflow-type: tm+mt
-source-wordcount: '749'
-ht-degree: 100%
+source-wordcount: '796'
+ht-degree: 94%
 ---
 # Sites Optimizer 设置
 
@@ -153,4 +153,8 @@ POST https://graph.microsoft.com/v1.0/sites/{siteId}/permissions
 4. 取消勾选&#x200B;**通知人员**，然后点击&#x200B;**共享**。
 
 共享完成后，在对话框中点击&#x200B;**验证连接**，然后点击&#x200B;**保存**。
+
+## 预检设置
+
+**印前检查设置**&#x200B;卡会打开印前检查审核的设置，如要忽略的链接。 Select **管理设置**&#x200B;以将其打开。 您可以更改一个站点的设置，如果您有权限，也可以更改整个组织的设置。 有关详细信息，请参阅[印前检查审核设置](./preflight/audit-settings.md)。
 
