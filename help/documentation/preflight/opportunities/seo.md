@@ -5,9 +5,9 @@ badgePreflightSEO: label="预检 — SEO" type="Caution" url="./seo.md" tooltip=
 product_v2:
   - id: fd1f54a9-f50c-467d-8956-cebbaf4f3eb8
     internal-label: Experience Manager
-source-git-commit: 659419fa2eb570b4e1fedf87c35c5c60c46ffc8a
+source-git-commit: baa8fd421a1e8c13fe6a3ee1f3c825cc330d8aae
 workflow-type: tm+mt
-source-wordcount: '206'
+source-wordcount: '228'
 ht-degree: 0%
 ---
 # 印前检查 — SEO审核
@@ -16,7 +16,7 @@ ht-degree: 0%
 
 Preflight中的&#x200B;**SEO**&#x200B;类别将审核分组，以评估针对搜索引擎优化页面的效果。 运行Preflight审核时，这些审核会评估页面的元数据、标题结构、链接和内容，以及在发布之前可以查看和解决的表面机会。
 
-在结果仪表板中，展开&#x200B;**SEO**&#x200B;类别以查看每次审核、审核是否通过以及审核找到的机会数。 选择审核以打开其详细信息页面并处理机会。 要了解如何解释结果和解决机会，请参阅[印前检查中的审核结果](../audit-results.md)。
+在结果仪表板中，展开&#x200B;**SEO**&#x200B;类别以查看每次审核、审核是否通过以及审核找到的机会数。 Select将进行审核，以打开其详细信息页面并抓住机会。 要了解如何解释结果和解决机会，请参阅[印前检查中的审核结果](../audit-results.md)。
 
 SEO类别包括以下审核：
 
@@ -27,3 +27,5 @@ SEO类别包括以下审核：
 * [Canonical](./seo/canonical.md) — 审阅页面的规范链接。
 * [正文大小](./seo/body-size.md) — 审阅页面上的正文内容量。
 * [Lorem ipsum](./seo/lorem-ipsum.md) — 检测内容中剩余的占位符文本。
+
+有些审核具有一些您可以为网站更改的设置，如要忽略的链接。 请参阅[印前检查审核设置](../audit-settings.md)。
