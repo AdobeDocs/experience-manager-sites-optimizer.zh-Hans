@@ -23,7 +23,7 @@ ht-degree: 0%
 
 Adobe Sites Optimizer中的&#x200B;**H1和Meta标记**&#x200B;机会建议对页面的主标题、标题标记和元描述进行改进。 它汇集了关键词研究、页面选择和检查建议的措辞，因此您可以审查建议，而不是从头开始起草每个更改。 您可以决定要编辑或批准的更改。 更新内容源和发布实时页面是单独的步骤。
 
-有关相关的公共产品指南，请参阅[元数据机会无效或缺失](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata)。
+有关相关的公共产品指南，请参阅[元数据机会无效或缺失](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata)。
 
 本文遵循的是Adobe Sites Optimizer University视频中演示的工作流程。
 
@@ -137,12 +137,12 @@ Adobe Sites Optimizer将元数据问题检测、建议的措辞和人工审查�
 
 ### 元数据无效或缺失机会
 
-Adobe的[元数据机会无效或缺失](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata)文档介绍了如何识别元数据问题、生成建议值、查看AI基本原理以及编辑建议。 H1和Meta标记视频在其录制的界面中演示了审核过程。 在应用更改之前，请检查您自己的站点的当前连接要求、权限和部署说明。
+Adobe的[元数据机会无效或缺失](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata)文档介绍了如何识别元数据问题、生成建议值、查看AI基本原理以及编辑建议。 H1和Meta标记视频在其录制的界面中演示了审核过程。 在应用更改之前，请检查您自己的站点的当前连接要求、权限和部署说明。
 
 ## 相关文档
 
-* [Adobe Sites Optimizer入门](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/basics)
-* [元数据无效或缺失机会](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata)
+* [Adobe Sites Optimizer入门](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-sites-optimizer/content/documentation/basics)
+* [元数据无效或缺失机会](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata)
 * [Google如何生成标题链接](https://developers.google.com/search/docs/appearance/title-link)
 * [Google如何生成搜索片段](https://developers.google.com/search/docs/appearance/snippet)
 
