@@ -8,7 +8,7 @@ duration: 421
 last-substantial-update: 2026-12-01
 jira: KT-23323
 hide: true
-source-git-commit: fe9e480690b875a6deda9604f1d90850fd3c37a1
+source-git-commit: e89479c4c41b14c5a76a3de855a1a2d788064805
 workflow-type: tm+mt
 source-wordcount: '1764'
 ht-degree: 0%
@@ -23,7 +23,7 @@ ht-degree: 0%
 
 Adobe Sites Optimizer中的&#x200B;**H1和Meta标记**&#x200B;机会建议对页面的主标题、标题标记和元描述进行改进。 它汇集了关键词研究、页面选择和检查建议的措辞，因此您可以审查建议，而不是从头开始起草每个更改。 您可以决定要编辑或批准的更改。 更新内容源和发布实时页面是单独的步骤。
 
-有关相关的公共产品指南，请参阅[元数据机会无效或缺失](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata)。
+有关相关的公共产品指南，请参阅[元数据机会无效或缺失](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata)。
 
 本文遵循的是Adobe Sites Optimizer University视频中演示的工作流程。
 
@@ -77,7 +77,7 @@ H1将页面介绍给访客，标题标记在浏览器中标识该页面并影响
 
 对于每个相关组，系统选择最适合的合格页面。 这有助于避免多个页面争夺相同的搜索意图。 如果没有足够的信息来进行合适的匹配，则可以延迟推荐。
 
-![课程匹配过程的概念图。 Semrush搜索和关键词数据会通知具有类似意图的查询组。 相关组与最适合的合格页面匹配。 推荐将分别针对其H1、标题标记和元描述进行评估，因此并非每个标记都需要更改。 如果没有足够的信息来进行适当的匹配，则推荐可能会被延迟。](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/fig-1-keywords-to-tags.png)
+![课程匹配过程的概念图。 Semrush搜索和关键词数据会通知具有类似意图的查询组。 相关组与最适合的合格页面匹配。 推荐将分别针对其H1、标题标记和元描述进行评估，因此并非每个标记都需要更改。 如果没有足够的信息来进行适当的匹配，则推荐可能会被延迟。](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/fig-1-keywords-to-tags.png){width="66%" align="center"}
 
 *课程将搜索意图连接到合适的页面，然后分别评估每个标记的推荐。*
 
@@ -95,13 +95,13 @@ H1将页面介绍给访客，标题标记在浏览器中标识该页面并影响
 
 1. **比较现有项和推荐。** 检查建议文本是否反映了页面主题、产品和声明。 仅当关键字匹配适合内容时，它才有用。
 
-   ![修复元标记表比较了H1、Meta标题和Meta说明的现有值和推荐值。](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/h1-meta-01-recommendations.png)
+   ![修复元标记表比较了H1、Meta标题和Meta说明的现有值和推荐值。](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/h1-meta-01-recommendations.png){align="center"}
 
    *将现有措辞与每个推荐进行比较。 Frescopa Coffee准备了示例数据，于05:43在视频中捕获。*
 
 1. **打开视图AI原理。** 请阅读页面本身旁边的说明。 理由支持这一决定；它不能代替核查事实。
 
-   ![AI基本原理弹出框说明建议的标题如何使页面的袋装咖啡和咖啡盒更加清晰，同时保留新鲜咖啡名称。](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/h1-meta-02-ai-rationale.png)
+   ![AI基本原理弹出框说明建议的标题如何使页面的袋装咖啡和咖啡盒更加清晰，同时保留新鲜咖啡名称。](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/h1-meta-02-ai-rationale.png){align="center"}
 
    *在接受该措辞之前，请阅读页面旁边的AI原理。 准备了示例数据，在06:01.*&#x200B;捕获
 
@@ -109,7 +109,7 @@ H1将页面介绍给访客，标题标记在浏览器中标识该页面并影响
 
 1. **选择适当的完成操作。** 仅使用&#x200B;**标记为已部署**&#x200B;来记录在其他位置完成的更改。 要通过支持的连接应用已批准的行，演示的工作流使用&#x200B;**部署到作者**。
 
-   ![已选择三个推荐行，并且已启用“部署到作者”按钮。 横幅状态本地模拟：没有网站更改。](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/h1-meta-03-deploy-to-author.png)
+   ![已选择三个推荐行，并且已启用“部署到作者”按钮。 横幅状态本地模拟：没有网站更改。](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/h1-meta-03-deploy-to-author.png){align="center"}
 
    *在使用“部署到创作”之前，Select已审阅行。 使用准备的示例数据进行的本地模拟，在06:21:处捕获，未发生站点更改。 更新源不会发布页面。*
 
@@ -137,12 +137,12 @@ Adobe Sites Optimizer将元数据问题检测、建议的措辞和人工审查�
 
 ### 元数据无效或缺失机会
 
-Adobe的[元数据机会无效或缺失](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata)文档介绍了如何识别元数据问题、生成建议值、查看AI基本原理以及编辑建议。 H1和Meta标记视频在其录制的界面中演示了审核过程。 在应用更改之前，请检查您自己的站点的当前连接要求、权限和部署说明。
+Adobe的[元数据机会无效或缺失](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata)文档介绍了如何识别元数据问题、生成建议值、查看AI基本原理以及编辑建议。 H1和Meta标记视频在其录制的界面中演示了审核过程。 在应用更改之前，请检查您自己的站点的当前连接要求、权限和部署说明。
 
 ## 相关文档
 
-* [Adobe Sites Optimizer入门](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-sites-optimizer/content/documentation/basics)
-* [元数据无效或缺失机会](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata)
+* [Adobe Sites Optimizer入门](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/basics)
+* [元数据无效或缺失机会](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata)
 * [Google如何生成标题链接](https://developers.google.com/search/docs/appearance/title-link)
 * [Google如何生成搜索片段](https://developers.google.com/search/docs/appearance/snippet)
 
