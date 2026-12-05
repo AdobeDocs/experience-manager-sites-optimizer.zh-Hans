@@ -17,7 +17,7 @@ ht-degree: 0%
 
 作者：**Angel Wu**，SEO/GEO内容战略专家
 
->[!VIDEO](https://video.tv.adobe.com/v/3508901/?learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3508909/?captions=chi_hans&learn=on){transcript=true}
 
 请观看课程，然后阅读以下文章以查看工作流。 演练使用准备的Frescopa Coffee示例数据和本地模拟的部署。
 
