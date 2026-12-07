@@ -155,7 +155,7 @@ Personal Agent Optimization在Beta版中提供，供合作创新客户使用。 
 
 *个人代理优化（测试版）中的“就绪”选项卡。 frescopa.coffee是Adobe的演示站点，数字是示例数据。 [查看全尺寸屏幕快照](assets/how-to-optimize-websites-for-personal-ai-agents/how-to-optimize-websites-for-personal-ai-agents-01-pao-readiness.png)。*
 
-要查看您自己的站点为个人代理准备的就绪情况，请在sitesoptimizer.live](https://sitesoptimizer.live/)上运行[免费检查。 输入您的域；无需登录。
+要查看您自己的站点为个人代理准备的就绪情况，请在sitesoptimizer.live[&#128279;](https://sitesoptimizer.live/)上运行免费检查。 输入您的域；无需登录。
 
 ## 常见问题解答 {#faq}
 
