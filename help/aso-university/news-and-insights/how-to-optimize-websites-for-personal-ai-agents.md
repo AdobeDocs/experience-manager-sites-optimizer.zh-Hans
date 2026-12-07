@@ -145,7 +145,7 @@ Signature-Agent: "https://chatgpt.com"
 
 ### 无障碍问题机会
 
-[辅助功能问题opportunity](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/accessibility-issues)查找您网站上的辅助功能问题，并将每个问题映射到Web内容辅助功能准则(WCAG)。 对于每个问题，它都会在&#x200B;**如何修复问题**&#x200B;下显示准则、对用户的影响、失败的元素以及它们在页面上的显示位置，并提供人工智能生成的建议。 自动部署修补程序需要Sites Optimizer Ultimate。 否则，**请求审批**&#x200B;会向AEM站点管理员发送一封包含修复详细信息的电子邮件。
+[辅助功能问题opportunity](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-sites-optimizer/content/documentation/opportunities/accessibility-issues)查找您网站上的辅助功能问题，并将每个问题映射到Web内容辅助功能准则(WCAG)。 对于每个问题，它都会在&#x200B;**如何修复问题**&#x200B;下显示准则、对用户的影响、失败的元素以及它们在页面上的显示位置，并提供人工智能生成的建议。 自动部署修补程序需要Sites Optimizer Ultimate。 否则，**请求审批**&#x200B;会向AEM站点管理员发送一封包含修复详细信息的电子邮件。
 
 ### Personal Agent Optimization (beta)
 
@@ -169,8 +169,8 @@ Personal Agent Optimization在Beta版中提供，供合作创新客户使用。 
 
 ## 相关文档 {#related-documentation}
 
-* [开始使用 AEM Sites Optimizer](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/basics)
-* [无障碍问题机会](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/accessibility-issues)
+* [开始使用 AEM Sites Optimizer](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-sites-optimizer/content/documentation/basics)
+* [无障碍问题机会](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-sites-optimizer/content/documentation/opportunities/accessibility-issues)
 * [Web 内容无障碍准则（WCAG）2.1](https://www.w3.org/TR/WCAG21/)
 * [OpenAI开发人员文档：代理访问](https://developers.openai.com/commerce/agent-access)
 * [Cloudflare changelog：用于管理AI流量的新选项](https://developers.cloudflare.com/changelog/post/2026-07-01-ai-traffic-options/)

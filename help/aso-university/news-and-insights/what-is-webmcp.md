@@ -218,7 +218,7 @@ WebMCP可帮助个人座席在已到达的页面上完成任务。 被发现仍�
 * [WebMCP解释器， W3C Web机器学习社区组](https://github.com/webmachinelearning/webmcp)
 * [WebMCP、面向开发人员的Chrome](https://developer.chrome.com/docs/ai/webmcp)
 * [站点工具， ChatGPT学习](https://learn.chatgpt.com/docs/webmcp)
-* [无障碍问题opportunity， AEM Sites Optimizer](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/accessibility-issues)
+* [无障碍问题opportunity， AEM Sites Optimizer](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-sites-optimizer/content/documentation/opportunities/accessibility-issues)
 
 ## 关于作者
 

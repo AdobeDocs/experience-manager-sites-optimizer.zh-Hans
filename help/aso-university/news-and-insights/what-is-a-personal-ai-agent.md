@@ -143,7 +143,7 @@ AEM Sites Optimizer可以检测您网站中的辅助功能问题，并根据Web�
 
 ### 无障碍问题机会
 
-[辅助功能问题机会](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/accessibility-issues)在其WCAG准则中列出了每个问题、其对用户的影响、失败的元素以及它们在页面上的显示位置。 AI生成的建议显示在&#x200B;**如何修复问题**&#x200B;下。 自动部署修补程序需要Sites Optimizer Ultimate；否则，**请求审批**&#x200B;会通知您的AEM站点管理员。 在应用更改之前，请查看当前文档以了解您网站的要求。
+[辅助功能问题机会](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-sites-optimizer/content/documentation/opportunities/accessibility-issues)在其WCAG准则中列出了每个问题、其对用户的影响、失败的元素以及它们在页面上的显示位置。 AI生成的建议显示在&#x200B;**如何修复问题**&#x200B;下。 自动部署修补程序需要Sites Optimizer Ultimate；否则，**请求审批**&#x200B;会通知您的AEM站点管理员。 在应用更改之前，请查看当前文档以了解您网站的要求。
 
 ## 常见问题解答 {#faq}
 
@@ -157,8 +157,8 @@ AEM Sites Optimizer可以检测您网站中的辅助功能问题，并根据Web�
 
 ## 相关文档 {#related-documentation}
 
-* [开始使用 AEM Sites Optimizer](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/basics)
-* [无障碍问题机会](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/accessibility-issues)
+* [开始使用 AEM Sites Optimizer](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-sites-optimizer/content/documentation/basics)
+* [无障碍问题机会](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-sites-optimizer/content/documentation/opportunities/accessibility-issues)
 * [Web 内容无障碍准则（WCAG）2.1](https://www.w3.org/TR/WCAG21/)
 * [OpenAI开发人员文档：代理访问](https://developers.openai.com/commerce/agent-access)
 * [什么是Poppy：个人代理协议？](what-is-poppy-the-personal-agent-protocol.md)
