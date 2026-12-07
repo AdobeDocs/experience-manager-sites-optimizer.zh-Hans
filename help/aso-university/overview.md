@@ -1,10 +1,10 @@
 ---
 title: Sites Optimizer大学
 description: 与Sites Optimizer University一起了解网站优化和SEO Essentials以及如何利用Adobe Experience Manager Sites Optimizer机会采取行动。
-source-git-commit: 8423651f28742ea9a9e0d70901e7c47d50a1acc2
+source-git-commit: 99ccecc04e1f8e3d78062363c17a97ee7835d12e
 workflow-type: tm+mt
-source-wordcount: '379'
-ht-degree: 3%
+source-wordcount: '513'
+ht-degree: 2%
 ---
 
 # Sites Optimizer大学
@@ -21,13 +21,40 @@ ht-degree: 3%
 
 ::::landing-cards-container
 :::card
-![什么是个人AI代理？](/help/aso-university/assets/coming-soon.png)
+![什么是个人AI代理？](https://images-tv.adobe.com/mpcv3/14180/3509201/d8195c30-94b5-4070-859b-b9dda5515d1d/7c75648993f4437aa7ff255b205827c3_1796409580-1920x1080.jpg)
 
-什么是个人AI代理？
+什么是个人人工智能代理？
 
-解释什么是个人人工智能代理，它们与聊天机器人有何不同，以及它们如何帮助人们完成任务。
+了解个人AI代理如何与网站交互以及如何准备其访问。
 
-[即将推出](news-and-insights/what-is-a-personal-ai-agent.md)
+[观看](news-and-insights/what-is-a-personal-ai-agent.md)
+:::
+:::card
+![个人代理优化就绪仪表板](news-and-insights/assets/how-to-optimize-websites-for-personal-ai-agents/how-to-optimize-websites-for-personal-ai-agents-01-pao-readiness.png)
+
+如何为个人AI代理优化网站？
+
+了解如何帮助代理访问、阅读和使用您的站点，并测试他们是否可以完成任务。
+
+[读取](news-and-insights/how-to-optimize-websites-for-personal-ai-agents.md)
+:::
+:::card
+![什么是Poppy：个人代理协议？](https://images-tv.adobe.com/mpcv3/14178/3509193/d8195c30-94b5-4070-859b-b9dda5515d1d/0d6e1a65a80a4641bf87e9b6b46e72e8_1796408409-1920x1080.jpg)
+
+什么是Poppy：个人代理协议？
+
+了解企业如何与个人AI代理合作，以及客户如何控制访问。
+
+[观看](news-and-insights/what-is-poppy-the-personal-agent-protocol.md)
+:::
+:::card
+![什么是WebMCP](https://images-tv.adobe.com/mpcv3/14179/3509194/d8195c30-94b5-4070-859b-b9dda5515d1d/66bc7d2d6ac04901b51c0edf1769e5ef_1796409240-1920x1080.jpg)
+
+什么是WebMCP
+
+了解网站如何公开供代理在浏览器中使用的工具。
+
+[观看](news-and-insights/what-is-webmcp.md)
 :::
 ::::
 
@@ -73,7 +100,7 @@ Source上的自动修复：查看并应用优化
 [即将推出](aso-in-action/image-alt-text-review-and-improve-your-descriptions.md)
 :::
 :::card
-![H1和Meta标记：查看和优化页面信号](/help/aso-university/assets/h1-and-meta-tags-review-and-optimize-your-page-signals.jpg)
+![H1和Meta标记：查看和优化页面信号](https://images-tv.adobe.com/mpcv3/14144/3508901/d8195c30-94b5-4070-859b-b9dda5515d1d/b3c66ed2ddb64ab9ba3787374b35dbcd_1796151479-1920x1080.jpg)
 
 H1和Meta标记：查看和优化页面信号
 
