@@ -17,7 +17,7 @@ ht-degree: 1%
 
 作者：**Quentin Yacoub**，SEO/地理专家
 
->[!VIDEO](https://video.tv.adobe.com/v/3509201/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3509221/?captions=chi_hans&learn=on&enablevpops)
 
 个人AI代理是一个AI助手，它从人员那里获得目标并在网络上为其完成目标。 它使用自己的浏览器搜索、单击和填写表单，并在用户关闭应用程序后继续工作。 与读取您的页面以回答问题的聊天机器人不同，代理操作您的网站，因此它需要一个可使用的界面。 使您的页面易于访问是最实用的准备方法，相同的修复方法也会帮助人员。
 

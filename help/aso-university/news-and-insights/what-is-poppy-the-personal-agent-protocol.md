@@ -16,7 +16,7 @@ ht-degree: 0%
 
 作者：**Quentin Yacoub**，SEO/地理专家
 
->[!VIDEO](https://video.tv.adobe.com/v/3509193/?learn=on&enablevpops){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3509203/?captions=chi_hans&learn=on&enablevpops){transcript=true}
 
 Poppy是“个人代理协议”的简称，是Meta和Sierra针对个人代理工作原理制定的开放标准
 代表一个人做生意。 一家企业在`/.well-known/poppy.json`处将一个poppy.json文件发布到

@@ -16,7 +16,7 @@ ht-degree: 0%
 
 作者：**Quentin Yacoub**，SEO/地理专家
 
->[!VIDEO](https://video.tv.adobe.com/v/3509194/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3509212/?captions=chi_hans&learn=on&enablevpops)
 
 WebMCP是建议的Web标准，它允许个人代理可以直接调用网页发布工具，而不是
 像用户那样在页面中点击。 它正在W3C Web机器学习社区中孵化
