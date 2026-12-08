@@ -2,9 +2,9 @@
 user-guide-title: Experience Manager Sites Optimizer
 breadcrumb-title: AEM Sites Optimizer
 user-guide-description: 这是用户指南的描述，将显示在登陆页面上。
-source-git-commit: a5675957ff4ff7d7097d4c301c991a529fb43010
+source-git-commit: d6cc75602d87ab6dd48ec623ba85b8f0cfe7da2a
 workflow-type: tm+mt
-source-wordcount: '150'
+source-wordcount: '169'
 ht-degree: 92%
 ---
 
@@ -60,6 +60,13 @@ ht-degree: 92%
         + 辅助功能{#preflight-accessibility}
           + [概述](/help/documentation/preflight/opportunities/accessibility.md)
           + [替代文本](/help/documentation/preflight/opportunities/accessibility/alt-text.md)
+          + [ARIA 标签](/help/documentation/preflight/opportunities/accessibility/aria-labels.md)
+          + [颜色对比度](/help/documentation/preflight/opportunities/accessibility/color-contrast.md)
+          + [键盘访问](/help/documentation/preflight/opportunities/accessibility/keyboard-access.md)
+          + [页面语言和标题](/help/documentation/preflight/opportunities/accessibility/page-language-and-title.md)
+          + [数据表](/help/documentation/preflight/opportunities/accessibility/data-tables.md)
+          + [媒体和动态效果](/help/documentation/preflight/opportunities/accessibility/media-and-motion.md)
+          + [间距和目标大小](/help/documentation/preflight/opportunities/accessibility/spacing-and-target-size.md)
         + SEO{#preflight-seo}
           + [概述](/help/documentation/preflight/opportunities/seo.md)
           + [元标记](/help/documentation/preflight/opportunities/seo/metatags.md)
