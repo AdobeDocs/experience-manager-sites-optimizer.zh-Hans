@@ -5,9 +5,9 @@ badgePreflightSEO: label="预检 — SEO" type="Caution" url="./seo.md" tooltip=
 product_v2:
   - id: fd1f54a9-f50c-467d-8956-cebbaf4f3eb8
     internal-label: Experience Manager
-source-git-commit: baa8fd421a1e8c13fe6a3ee1f3c825cc330d8aae
+source-git-commit: 4167e388698daeb09a6303b94f8fef3466c342c0
 workflow-type: tm+mt
-source-wordcount: '228'
+source-wordcount: '244'
 ht-degree: 0%
 ---
 # 印前检查 — SEO审核
@@ -27,5 +27,6 @@ SEO类别包括以下审核：
 * [Canonical](./seo/canonical.md) — 审阅页面的规范链接。
 * [正文大小](./seo/body-size.md) — 审阅页面上的正文内容量。
 * [Lorem ipsum](./seo/lorem-ipsum.md) — 检测内容中剩余的占位符文本。
+* [搜索词](./seo/term-search.md)：查找为您的组织或站点配置的词和短语（带有推荐的可选替换项）。
 
 有些审核具有一些您可以为网站更改的设置，如要忽略的链接。 请参阅[印前检查审核设置](../audit-settings.md)。

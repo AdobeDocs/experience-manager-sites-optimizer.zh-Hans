@@ -5,14 +5,18 @@ badgePreflightSEO: label="预检 — SEO" type="Caution" url="../seo.md" tooltip
 product_v2:
   - id: fd1f54a9-f50c-467d-8956-cebbaf4f3eb8
     internal-label: Experience Manager
-source-git-commit: 659419fa2eb570b4e1fedf87c35c5c60c46ffc8a
+source-git-commit: 4167e388698daeb09a6303b94f8fef3466c342c0
 workflow-type: tm+mt
-source-wordcount: '375'
+source-wordcount: '448'
 ht-degree: 1%
 ---
 # Preflight - Lorem ipsum审核
 
 **Lorem ipsum**&#x200B;审核可检测页面内容中留下的占位符文本。
+
+>[!NOTE]
+>
+>Lorem ipsum审核已弃用。 请改用[搜索词审核](./term-search.md)。 您的网站必须先启用搜索词，然后才能使用。 将`lorem ipsum`配置为搜索词以继续检查此占位符短语。 启用两个审核后，将在&#x200B;**Lorem ipsum**&#x200B;和&#x200B;**搜索词**&#x200B;下报告每个匹配的位置，直到移除Lorem ipsum审核为止。
 
 ## 为什么它很重要
 
@@ -37,7 +41,7 @@ ht-degree: 1%
 
 ## 已知限制
 
-* **只检测到“lorem ipsum”：**&#x200B;其他占位符文本，如“TBD”或其他不带“lorem ipsum”的拉丁填充词。
+* **只检测到“lorem ipsum”：**&#x200B;其他占位符文本，如“TBD”或其他不带“lorem ipsum”的拉丁填充词。 要检查已配置的字词和短语，请使用[搜索词审核](./term-search.md)。
 * **页面**&#x200B;上的突出显示不适用于页面标题或元数据，因为它们未显示在页面上。 使用&#x200B;**详细信息**&#x200B;和&#x200B;**元素**&#x200B;框查找文本。
 
 ## 如何解决
@@ -46,4 +50,4 @@ ht-degree: 1%
 
 在页面&#x200B;**上使用**&#x200B;高亮显示（如果可用）。 隐藏元素可能以其他屏幕大小出现在菜单或对话框中。
 
-替换或删除占位符文本。 对于替换文本和辅助功能标签，请描述图像或控件。 有关更多指导，请参阅Preflight[&#128279;](../../audit-results.md)中的审核结果。
+替换或删除占位符文本。 对于替换文本和辅助功能标签，请描述图像或控件。 有关更多指导，请参阅Preflight](../../audit-results.md)中的[审核结果。
