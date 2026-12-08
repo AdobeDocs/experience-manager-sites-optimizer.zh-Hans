@@ -75,6 +75,6 @@ ht-degree: 0%
 * **AEM Sites页面编辑器和Adobe Managed Services (AMS)：**&#x200B;当Preflight在页面上找到元素时，它会滚动到元素并概述它。 突出显示需要&#x200B;**编辑模式**。
 * 此审核尚不支持&#x200B;**通用编辑器：**&#x200B;高亮显示。 使用&#x200B;**元素**&#x200B;部分中的文本或CSS选择器查找元素。
 
-有关详细信息，请参阅页面](../../audit-results.md#highlight-on-page)上的[突出显示。
+有关详细信息，请参阅页面[&#128279;](../../audit-results.md#highlight-on-page)上的突出显示。
 
 要了解如何查看和解决机会，请参阅[Preflight中的审核结果](../../audit-results.md)。
